@@ -1,0 +1,69 @@
+generating 50000000 random bases...
+2-bit packed stream: 12.5 MB
+
+k=31 m=15 (w=17, t=15, s=4, mod inactive (t=m))
+ streaming (batched engine):
+  random         t=15     6.56 ns/kmer   152.37 M/s   density=0.11118  (1/w=0.05882)  avg-spkm-len=8.99
+  mod            t=15     7.14 ns/kmer   139.98 M/s   density=0.11118  (1/w=0.05882)  avg-spkm-len=8.99
+  oc-mod         t=15    13.21 ns/kmer    75.67 M/s   density=0.09073  (1/w=0.05882)  avg-spkm-len=11.02
+ streaming (re-scan engine):
+  random         t=15     8.03 ns/kmer   124.52 M/s   density=0.11118  (1/w=0.05882)  avg-spkm-len=8.99
+  mod            t=15     9.04 ns/kmer   110.57 M/s   density=0.11118  (1/w=0.05882)  avg-spkm-len=8.99
+  oc-mod         t=15    15.90 ns/kmer    62.89 M/s   density=0.09073  (1/w=0.05882)  avg-spkm-len=11.02
+  single kmer (uint64): random 20.29 ns/kmer,  mod 15.87 ns/kmer,  open-closed mod 76.30 ns/kmer
+
+k=31 m=19 (w=13, t=6, s=4, mod ACTIVE)
+ streaming (batched engine):
+  random         t=6      6.42 ns/kmer   155.76 M/s   density=0.14283  (1/w=0.07692)  avg-spkm-len=7.00
+  mod            t=6      7.00 ns/kmer   142.85 M/s   density=0.11120  (1/w=0.07692)  avg-spkm-len=8.99
+  oc-mod         t=6     11.78 ns/kmer    84.89 M/s   density=0.10898  (1/w=0.07692)  avg-spkm-len=9.18
+ streaming (re-scan engine):
+  random         t=6      9.30 ns/kmer   107.52 M/s   density=0.14283  (1/w=0.07692)  avg-spkm-len=7.00
+  mod            t=6      7.87 ns/kmer   127.01 M/s   density=0.11120  (1/w=0.07692)  avg-spkm-len=8.99
+  oc-mod         t=6     19.74 ns/kmer    50.67 M/s   density=0.10898  (1/w=0.07692)  avg-spkm-len=9.18
+  single kmer (uint64): random 13.83 ns/kmer,  mod 27.42 ns/kmer,  open-closed mod 109.64 ns/kmer
+
+k=31 m=21 (w=11, t=10, s=4, mod ACTIVE)
+ streaming (batched engine):
+  random         t=10     6.75 ns/kmer   148.05 M/s   density=0.16610  (1/w=0.09091)  avg-spkm-len=6.02
+  mod            t=10     6.84 ns/kmer   146.11 M/s   density=0.12991  (1/w=0.09091)  avg-spkm-len=7.70
+  oc-mod         t=10    12.66 ns/kmer    79.01 M/s   density=0.12289  (1/w=0.09091)  avg-spkm-len=8.14
+ streaming (re-scan engine):
+  random         t=10     8.45 ns/kmer   118.30 M/s   density=0.16610  (1/w=0.09091)  avg-spkm-len=6.02
+  mod            t=10     7.87 ns/kmer   127.08 M/s   density=0.12991  (1/w=0.09091)  avg-spkm-len=7.70
+  oc-mod         t=10    17.07 ns/kmer    58.57 M/s   density=0.12289  (1/w=0.09091)  avg-spkm-len=8.14
+  single kmer (uint64): random 9.45 ns/kmer,  mod 20.24 ns/kmer,  open-closed mod 84.69 ns/kmer
+
+k=47 m=26 (w=22, t=4, s=4, mod ACTIVE)
+ streaming (batched engine):
+  random         t=4      5.62 ns/kmer   177.96 M/s   density=0.08622  (1/w=0.04545)  avg-spkm-len=11.60
+  mod            t=4      6.27 ns/kmer   159.58 M/s   density=0.06601  (1/w=0.04545)  avg-spkm-len=15.15
+  oc-mod         t=4      7.07 ns/kmer   141.51 M/s   density=0.06755  (1/w=0.04545)  avg-spkm-len=14.80
+ streaming (re-scan engine):
+  random         t=4      7.25 ns/kmer   137.98 M/s   density=0.08622  (1/w=0.04545)  avg-spkm-len=11.60
+  mod            t=4      6.88 ns/kmer   145.44 M/s   density=0.06601  (1/w=0.04545)  avg-spkm-len=15.15
+  oc-mod         t=4      8.69 ns/kmer   115.06 M/s   density=0.06755  (1/w=0.04545)  avg-spkm-len=14.80
+  single kmer (uint128): random 24.61 ns/kmer,  mod 52.76 ns/kmer,  open-closed mod 168.50 ns/kmer
+
+k=55 m=30 (w=26, t=4, s=4, mod ACTIVE)
+ streaming (batched engine):
+  random         t=4      5.35 ns/kmer   186.91 M/s   density=0.07335  (1/w=0.03846)  avg-spkm-len=13.63
+  mod            t=4      6.13 ns/kmer   163.07 M/s   density=0.05612  (1/w=0.03846)  avg-spkm-len=17.82
+  oc-mod         t=4      6.72 ns/kmer   148.72 M/s   density=0.05748  (1/w=0.03846)  avg-spkm-len=17.40
+ streaming (re-scan engine):
+  random         t=4      7.29 ns/kmer   137.14 M/s   density=0.07335  (1/w=0.03846)  avg-spkm-len=13.63
+  mod            t=4      6.58 ns/kmer   152.00 M/s   density=0.05612  (1/w=0.03846)  avg-spkm-len=17.82
+  oc-mod         t=4      8.22 ns/kmer   121.68 M/s   density=0.05748  (1/w=0.03846)  avg-spkm-len=17.40
+  single kmer (uint128): random 27.46 ns/kmer,  mod 55.53 ns/kmer,  open-closed mod 196.46 ns/kmer
+
+k=63 m=31 (w=33, t=31, s=4, mod inactive (t=m))
+ streaming (batched engine):
+  random         t=31     5.16 ns/kmer   193.77 M/s   density=0.05880  (1/w=0.03030)  avg-spkm-len=17.01
+  mod            t=31     6.67 ns/kmer   149.95 M/s   density=0.05880  (1/w=0.03030)  avg-spkm-len=17.01
+  oc-mod         t=31    11.40 ns/kmer    87.69 M/s   density=0.04642  (1/w=0.03030)  avg-spkm-len=21.54
+ streaming (re-scan engine):
+  random         t=31     6.49 ns/kmer   154.07 M/s   density=0.05880  (1/w=0.03030)  avg-spkm-len=17.01
+  mod            t=31     8.34 ns/kmer   119.95 M/s   density=0.05880  (1/w=0.03030)  avg-spkm-len=17.01
+  oc-mod         t=31    14.18 ns/kmer    70.52 M/s   density=0.04642  (1/w=0.03030)  avg-spkm-len=21.54
+  single kmer (uint128): random 35.83 ns/kmer,  mod 35.81 ns/kmer,  open-closed mod 191.09 ns/kmer
+
